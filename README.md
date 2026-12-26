@@ -45,7 +45,7 @@ The one-page dashboard includes:
 
 ## Dashboard Preview
 
-![Renewable Energy Dashboard](dashboard_screenshot.png)
+![Renewable Energy Dashboard](dashboard.png)
 
 ## Project Files
 - `Renewable_Energy_Dashboard.pbix` – Power BI dashboard.
